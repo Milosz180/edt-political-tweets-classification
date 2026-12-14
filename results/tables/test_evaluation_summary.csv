@@ -1,0 +1,5 @@
+Model,Temp (T),Próg tau,Test LogLoss (raw),Test LogLoss (cal),Test ECE (raw),Test ECE (cal),Test Macro F1 (tau=0.5),Test Macro F1 (opt tau),Test ROC-AUC,Test PR-AUC
+Baseline MLP (unpacked),1.0,0.49,0.4851,0.4851,0.0265,0.0265,0.7577,0.7591,0.844,0.8491
+Baseline RoBERTa,2.17,0.518,0.5534,0.4579,0.1081,0.0209,0.7707,0.7703,0.8626,0.8672
+Reg-RoBERTa,2.441,0.491,0.5832,0.4553,0.1143,0.0198,0.7733,0.7726,0.8644,0.8693
+Smooth-RoBERTa,1.74,0.486,0.5169,0.4654,0.0932,0.0372,0.7723,0.7726,0.862,0.8662
